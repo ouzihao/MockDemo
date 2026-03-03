@@ -1,0 +1,16 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.0.2)
+
+2026-02-14T00:06:41.547+08:00  INFO 95649 --- [           main] o.xdclass.mockdemo.MockDemoApplication   : Starting MockDemoApplication using Java 21.0.3 with PID 95649 (/Users/ramihoo/Desktop/code/java_code/MockDemo/target/MockDemo-0.0.1-SNAPSHOT.jar started by ramihoo in /Users/ramihoo/Desktop/code/java_code/MockDemo)
+2026-02-14T00:06:41.549+08:00  INFO 95649 --- [           main] o.xdclass.mockdemo.MockDemoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-14T00:06:41.799+08:00  INFO 95649 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-14T00:06:41.801+08:00  INFO 95649 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-14T00:06:41.819+08:00  INFO 95649 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+Netty KQueue Server started on port: 8081
+2026-02-14T00:06:43.004+08:00  INFO 95649 --- [           main] o.xdclass.mockdemo.MockDemoApplication   : Started MockDemoApplication in 1.724 seconds (process running for 1.966)
